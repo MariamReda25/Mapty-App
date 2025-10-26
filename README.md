@@ -89,3 +89,10 @@ open index.html
 https://mapty-app-project-oop.netlify.app/
 
 💡 This project was inspired by Jonas Schmedtmann’s “The Complete JavaScript Course”
+
+
+## 🙏 Acknowledgments
+
+- Course material from [Jonas Schmedtmann's JavaScript Course](https://www.udemy.com/course/the-complete-javascript-course/)
+
+
