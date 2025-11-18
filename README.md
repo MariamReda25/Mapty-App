@@ -84,9 +84,9 @@ open index.html
    - Allow geolocation access when prompted
    - Click anywhere on map to create your first workout!
 
-## 📌 Project link on Netlify :
+## 📌 Project link on Vercel :
 
-https://mapty-app-project-oop.netlify.app/
+[Live Demo ](https://mapty-app-sable.vercel.app/)
 
 💡 This project was inspired by Jonas Schmedtmann’s “The Complete JavaScript Course”
 
